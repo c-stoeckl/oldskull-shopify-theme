@@ -15,8 +15,8 @@
         "image_PpAMWH": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Grungiges_Black-Deals-Banner_mit_3_fur_2.jpg",
-            "mobile_image": "shopify://shop_images/Grunge-Angebot__Black_Deals_3_fur_2.jpg",
+            "image": "shopify://shop_images/Oldskull-blackweeks-teaser-banner.jpg",
+            "mobile_image": "shopify://shop_images/Oldskull-blackweeks-teaser-banner-mobile.jpg",
             "slide_link": "shopify://collections/shop-all",
             "subheading": "",
             "title": "",
