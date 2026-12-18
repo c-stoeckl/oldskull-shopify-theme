@@ -87,8 +87,8 @@
         "richtext_7Lknxh": {
           "type": "richtext",
           "settings": {
-            "richtext": "<p><a href=\"/collections/shop-all\" title=\"Shop all\"><strong>BLACK DEALS: 50% UND MEHR AUF ALLES!</strong></a></p>",
-            "icon": "shirt",
+            "richtext": "<p><a href=\"/collections/shop-all\" title=\"Shop all\"><strong>XMAS DEAL:<br/>50% UND MEHR + 3FOR2 AUF ALLES!</strong></a></p>",
+            "icon": "gift",
             "icon_size": "large",
             "enable_box": true,
             "box_color": "#c40000",
